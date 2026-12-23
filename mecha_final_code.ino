@@ -1,16 +1,16 @@
 #include <Servo.h>
 
-// Motor Pin
+// Motor pins
 const int motor1Pin1 = 24;
 const int motor1Pin2 = 26;
 const int motor2Pin1 = 28;
 const int motor2Pin2 = 30;
 
-// Server Pin
+// Servo pins
 const int servo1Pin = 2;
 const int servo2Pin = 3;
 
-// IR sensor Pin
+// IR sensor pin
 const int irSensorPin = 4;
 
 Servo servo1;
@@ -28,11 +28,11 @@ void setup() {
   // set IR sensors as input
   pinMode(irSensorPin, INPUT);
 
-  // ATTACH SERVOS
+  // attach servos
   servo1.attach(servo1Pin);
   servo2.attach(servo2Pin);
 
-  // initial servo positions
+  // servo1: lock open. servo2 is continuous rotation, so 90 = stop
   servo1.write(90);
   servo2.write(90);
 }
